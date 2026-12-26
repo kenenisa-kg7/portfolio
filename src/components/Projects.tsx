@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 
-// Leave github or live as "" to hide that button
+// Leave github, live or video empty to hide that button
 const projects = [
   {
     title: "Streamify",
@@ -11,6 +11,7 @@ const projects = [
     tech: ["Next.js", "TypeScript", "Express", "PostgreSQL", "Prisma", "Gemini API"],
     github: "https://github.com/kenenisa-kg7/streamify",
     live: "https://streamify-five-sand.vercel.app",
+    video: "",
     color: "#60a5fa",
   },
   {
@@ -20,25 +21,18 @@ const projects = [
     tech: ["Next.js", "React", "TypeScript", "Express", "PostgreSQL", "Zod", "Leaflet"],
     github: "",
     live: "",
+    video: "",
     color: "#a78bfa",
   },
   {
-    title: "SmartJob",
-    type: "Team project",
-    description: "A job platform that helps seekers find work and employers manage vacancies.",
-    tech: ["React", "Node.js", "REST APIs", "TypeScript", "PostgreSQL"],
-    github: "",
-    live: "",
-    color: "#34d399",
-  },
-  {
     title: "AbolChat",
-    type: "Team project",
-    description: "A campus social platform for university students, with communication, academic collaboration and group interaction.",
-    tech: ["React", "Node.js", "PostgreSQL", "WebSockets"],
+    type: "Team project · Frontend developer",
+    description: "A campus-only social platform for university students, with profiles, posts, likes, comments and groups. I worked on the frontend as part of a team.",
+    tech: ["React"],
     github: "",
     live: "",
-    color: "#fb923c",
+    video: "https://youtu.be/42hoA6NxhOo",
+    color: "#34d399",
   },
 ];
 
@@ -117,6 +111,11 @@ export default function Projects() {
                 {project.github && (
                   <a href={project.github} target="_blank" rel="noreferrer" style={{ ...linkStyle, color: "#9ca3af" }}>
                     GitHub ↗
+                  </a>
+                )}
+                {project.video && (
+                  <a href={project.video} target="_blank" rel="noreferrer" style={{ ...linkStyle, color: "#60a5fa" }}>
+                    Watch Demo ↗
                   </a>
                 )}
                 {project.live && (
