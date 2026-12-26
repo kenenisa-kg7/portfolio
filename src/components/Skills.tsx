@@ -16,12 +16,12 @@ const skillGroups = [
   {
     category: "Database",
     color: "#34d399",
-    skills: ["PostgreSQL", "MySQL", "Prisma ORM", "Firebase"],
+    skills: ["PostgreSQL", "MySQL", "Prisma ORM"],
   },
   {
     category: "Tools & Others",
     color: "#fb923c",
-    skills: ["Git", "GitHub", "Docker", "Vercel", "Railway"],
+    skills: ["Git", "GitHub", "Vercel", "Render","Docker"],
   },
 ];
 

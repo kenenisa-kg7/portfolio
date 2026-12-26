@@ -57,21 +57,18 @@ export default function About() {
             style={{ display: "flex", flexDirection: "column", gap: "16px" }}
           >
             <p style={{ color: "#d1d5db", lineHeight: "1.8", fontSize: "15px" }}>
-              I am a Software Engineering student at Adama Science and
-              Technology University with real-world experience building
-              fullstack web applications. I worked as a Full-Stack Developer
-              at Efuye Gela Tech, where I built and shipped production-grade
-              digital platforms from frontend to backend.
-            </p>
-            <p style={{ color: "#d1d5db", lineHeight: "1.8", fontSize: "15px" }}>
-              I specialize in building fast, scalable web applications using
-              React, Next.js, Node.js, and PostgreSQL. I am passionate about
-              clean code, great user experiences, and continuously learning
-              new technologies.
-            </p>
+  I am a Software Engineering student at Adama Science and
+  Technology University, building full-stack web applications.
+  I completed an internship at Efuye Gela Tech.
+</p>
+<p style={{ color: "#d1d5db", lineHeight: "1.8", fontSize: "15px" }}>
+  I work with React, Next.js, Node.js, and PostgreSQL. I am
+  passionate about clean code, great user experiences, and
+  continuously learning new technologies.
+</p>
             <p style={{ color: "#9ca3af", lineHeight: "1.8", fontSize: "15px" }}>
-              Currently exploring AI integration in web applications and
-              actively looking for remote freelance opportunities.
+              I have added AI features to a web app and am actively looking
+for remote freelance opportunities.
             </p>
           </motion.div>
 
