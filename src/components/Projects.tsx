@@ -9,7 +9,7 @@ const projects = [
     type: "Personal project",
     description: "A full-stack movie discovery app with profiles, watchlists, trailers, personalized recommendations and an AI movie chatbot.",
     tech: ["Next.js", "TypeScript", "Express", "PostgreSQL", "Prisma", "Gemini API"],
-    github: "https://github.com/kenenisa-kg7/streamify",
+    github: "https://streamify-keno.vercel.app",
     live: "https://streamify-five-sand.vercel.app",
     video: "",
     color: "#60a5fa",
